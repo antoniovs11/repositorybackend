@@ -1,9 +1,9 @@
 require('dotenv').config()
 const http= require('http')
 
-function requestController(){
-console.log('Bienvenidos al curso')
-
+const requestController= function(req, res){
+    res.writeHead(200, {"Content-Type": "text/plain"})
+    res.end("BIENVENIDOS AL CURSO")
 }
 
 const server=http.createServer(requestController)
